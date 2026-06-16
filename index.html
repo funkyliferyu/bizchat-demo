@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>비즈챗 데모 · 사용자 시나리오</title>
+<link rel="stylesheet" href="styles/tokens.css" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+    background: #f3f4f6;
+    color: #111827;
+    min-height: 100vh;
+    padding: 48px 24px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  .hero {
+    background: linear-gradient(135deg, #064e3b, #065f46 60%, #047857);
+    color: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 28px;
+    box-shadow: 0 16px 40px rgba(6, 78, 59, 0.25);
+  }
+  .hero .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #6ee7b7; margin-bottom: 10px; }
+  .hero h1 { font-size: 28px; margin-bottom: 12px; }
+  .hero p { font-size: 15px; line-height: 1.6; color: #d1fae5; max-width: 620px; }
+  .hero .start-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    margin-top: 24px; padding: 14px 28px;
+    background: #fff; color: #065f46;
+    border-radius: 999px; font-weight: 800; font-size: 15px;
+    text-decoration: none; transition: transform 0.15s ease;
+  }
+  .hero .start-btn:hover { transform: translateY(-2px); }
+  .tip {
+    display: flex; gap: 10px; align-items: flex-start;
+    background: #fffbeb; border: 1px solid #fcd34d; border-radius: 12px;
+    padding: 14px 18px; margin-bottom: 28px; font-size: 14px; line-height: 1.55; color: #92400e;
+  }
+  .tip b { color: #b45309; }
+  h2 { font-size: 18px; margin-bottom: 14px; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+  .step-card {
+    display: flex; gap: 12px; align-items: flex-start;
+    background: #fff; border: 1px solid #e5e7eb; border-radius: 14px;
+    padding: 16px; text-decoration: none; color: inherit;
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .step-card:hover { box-shadow: 0 8px 20px rgba(0,0,0,0.08); transform: translateY(-2px); }
+  .step-num {
+    flex: none; width: 30px; height: 30px; border-radius: 50%;
+    background: #d1fae5; color: #065f46;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 13px;
+  }
+  .step-card strong { display: block; font-size: 14px; margin-bottom: 4px; }
+  .step-card span { font-size: 12.5px; color: #6b7280; line-height: 1.5; }
+  footer { margin-top: 36px; font-size: 12.5px; color: #9ca3af; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="kicker">SOHO BIZCHAT DEMO</div>
+    <h1>비즈챗 사용자 시나리오 데모</h1>
+    <p>소상공인(홍익분식 점주)이 비즈챗을 알게 된 후, AI로 메시지와 이미지를 만들고 타겟을 골라 캠페인을 등록·확인하기까지의 전 과정을 12단계로 체험합니다.</p>
+    <a class="start-btn" href="product_landing.html">▶ 시나리오 시작하기</a>
+  </section>
+
+  <div class="tip">
+    💡
+    <div><b>사용 방법</b> — 각 화면 우상단의 <b>[사용자 시나리오]</b> 버튼으로 클릭해야 할 버튼의 하이라이트와 안내 말풍선을 켜고 끌 수 있습니다. 주황색으로 표시된 버튼을 누르면 다음 화면으로 이동하며, 데모 바의 ‹ › 버튼으로도 화면을 오갈 수 있습니다.</div>
+  </div>
+
+  <h2>시나리오 단계</h2>
+  <div class="steps">
+    <a class="step-card" href="product_landing.html"><span class="step-num">1</span><div><strong>서비스 소개</strong><span>비즈챗 소개를 확인하고 캠페인 만들기 시작</span></div></a>
+    <a class="step-card" href="dashboard.html"><span class="step-num">2</span><div><strong>대시보드 확인</strong><span>발송 현황·크레딧 확인 후 신규 캠페인 생성</span></div></a>
+    <a class="step-card" href="ai_message_composer.html"><span class="step-num">3</span><div><strong>AI 메시지 작성</strong><span>AI 추천 메시지 선택 후 캠페인 생성</span></div></a>
+    <a class="step-card" href="image_template_generator.html"><span class="step-num">4</span><div><strong>이미지 템플릿 생성</strong><span>검수 완료 템플릿으로 캠페인 이미지 선택</span></div></a>
+    <a class="step-card" href="targeting_management.html"><span class="step-num">5</span><div><strong>타겟 선택 — Maptics</strong><span>지오펜스(홍대입구 800m) 조건 확인</span></div></a>
+    <a class="step-card" href="targeting_ats.html"><span class="step-num">6</span><div><strong>타겟 선택 — ATS</strong><span>조건 기반 타겟과 모수(150명) 확인</span></div></a>
+    <a class="step-card" href="targeting_mdn.html"><span class="step-num">7</span><div><strong>타겟 선택 — MDN</strong><span>단골 고객 업로드 목록(812명) 확인 후 Maptics로 복귀</span></div></a>
+    <a class="step-card" href="targeting_maptics_confirm.html"><span class="step-num">8</span><div><strong>타겟 확정 — Maptics</strong><span>홍대입구 800m 타겟으로 캠페인 생성 확정</span></div></a>
+    <a class="step-card" href="campaign_wizard.html"><span class="step-num">9</span><div><strong>발송 정보 입력</strong><span>발송 일시·최대 발송 수 확인 후 검수 요청</span></div></a>
+    <a class="step-card" href="campaign_list.html"><span class="step-num">10</span><div><strong>캠페인 목록 확인</strong><span>등록된 캠페인의 검수 상태 확인</span></div></a>
+    <a class="step-card" href="campaign_stats.html"><span class="step-num">11</span><div><strong>성과 확인</strong><span>확인율·반응률, 연령/지역 리포트 확인</span></div></a>
+    <a class="step-card" href="auto_generation_settings.html"><span class="step-num">12</span><div><strong>자동 생성 설정</strong><span>AI 캠페인 자동 제안 주기 설정으로 마무리</span></div></a>
+  </div>
+
+  <footer>정적 HTML 데모 · 원본: bizplanet-mockup-codex-kit · CLAUDE-BIZCHAT</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@1.3.9/dist/web/static/pretendard.css');
+
+:root {
+  --bp-bg: #F5F6FA;
+  --bp-surface: #FFFFFF;
+  --bp-surface-2: #F0F2F8;
+  --bp-border: #E8EAF2;
+  --bp-border-strong: #D0D5E3;
+
+  --bp-text: #141926;
+  --bp-text-2: #5A6070;
+  --bp-text-3: #9AA0B4;
+
+  --bp-blue: #2B4FD8;
+  --bp-blue-light: #EEF2FE;
+  --bp-blue-soft: #8AABFF;
+
+  --bp-navy: #0F1420;
+  --bp-navy-2: #1E2A4A;
+
+  --bp-green: #0A9E68;
+  --bp-green-light: #EBF7F2;
+  --bp-green-gradient-end: #00D4AA;
+
+  --bp-orange: #D4621A;
+  --bp-orange-light: #FEF3EB;
+  --bp-yellow: #FFB800;
+  --bp-yellow-light: #FFF8E1;
+
+  --bp-red: #C93048;
+  --bp-red-light: #FCEAED;
+
+  --bp-purple: #6B3FD4;
+  --bp-purple-light: #F0EBFE;
+  --bp-purple-gradient-end: #B06EFF;
+
+  --bp-sidebar-w: 216px;
+  --bp-topbar-h: 56px;
+  --bp-radius-sm: 8px;
+  --bp-radius-card: 12px;
+  --bp-content-pad-x: 32px;
+  --bp-content-pad-y: 26px;
+
+  --bp-font-display: 'Pretendard', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --bp-font-body: 'Pretendard', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
