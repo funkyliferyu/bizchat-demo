@@ -5373,6 +5373,7 @@ a.btn { text-decoration: none; }
   font-weight: 900;
 }
 .composer-segment .active { background: var(--bp-surface); color: var(--bp-green); box-shadow: 0 1px 2px rgba(20,25,38,.06); }
+.message-type-segment { grid-template-columns: repeat(3, 1fr); }
 .composer-toggle-row {
   display: flex;
   justify-content: space-between;
@@ -5702,6 +5703,13 @@ a.btn { text-decoration: none; }
 .template-image-mock.photo .template-period { color: rgba(255,255,255,.72); }
 .template-legal { position: absolute; left: 18px; right: 18px; bottom: 16px; color: var(--bp-text-3); font-size: 10px; font-weight: 700; }
 .template-image-mock.photo .template-legal { color: rgba(255,255,255,.62); }
+
+/* 실사 이미지 템플릿 (분식실사이미지형 / 분식 일러스트형 / 시즌 이벤트형) */
+/* 카드 폭이 바뀌어도 배너 원본 비율(3:2)을 유지해 확대/왜곡 방지 */
+.candidate-preview .template-image-mock { aspect-ratio: 3 / 2; min-height: 0; }
+.template-image-mock.image-photo { display: block; padding: 0; min-height: 0; background: var(--bp-surface-2); }
+.template-image-mock.image-photo::before { display: none; }
+.template-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .variant-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .variant-grid.regen-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .variant-grid > div {
