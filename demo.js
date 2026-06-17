@@ -71,7 +71,7 @@
       page: 'campaign_list.html',
       label: '캠페인 목록 확인',
       target: { selector: 'a.nav-item', text: '통계/리포트' },
-      guide: '등록된 캠페인이 검수 대기 상태로 보입니다. 좌측 메뉴 [통계/리포트]를 눌러 완료 캠페인 성과를 확인합니다.',
+      guide: '등록된 캠페인이 검수 대기 상태로 보입니다. 좌측 메뉴 [통계/리포트]를 눌러 완료 시의 캠페인 성과를 확인합니다.',
       next: 'campaign_stats.html'
     },
     {
